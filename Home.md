@@ -1,5 +1,11 @@
 # Application Name: dMarkt
 
+The name "dMarkt" represents the digitization of the traditional market where consumers can purchase goods from local stores and receive them through a delivery service. The "d" in "dMarkt" stands for digital, emphasizing the role technology plays in connecting consumers, stores, and delivery drivers. The word "Markt" is a nod to the traditional market, where people gather to buy and sell goods.
+
+The name "dMarkt" fits the application because it accurately represents the core function of the platform - providing a digital marketplace for consumers to purchase goods from local stores. The name is easy to remember, and its simplicity and clear message make it appealing to a wide range of users. Additionally, the name is short and catchy, which makes it easy to share and promotes brand recognition.
+
+In conclusion, the name "dMarkt" is an excellent fit for the application as it accurately represents the platform's purpose and functions, is easy to remember and share, and is a clear and concise name that effectively communicates the message of a digital marketplace.
+
 
 # Introduction:
 
