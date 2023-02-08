@@ -14,24 +14,24 @@ This application serves as a middleman between stores, customers, and delivery d
 
 ## Features:
 
-Customers can create an account and search for stores near their location to purchase goods from.
-Customers can purchase goods from a store and leave a tip for the delivery driver through the application.
-Store owners can create an account and list their store on the application, adding and managing the goods they are selling.
-Store owners can create coupons for customers to use to receive discounts on their purchases.
-Delivery drivers can create an account and register as a driver on the application, viewing a map of nearby stores that need deliveries and choosing which deliveries to accept.
-Delivery drivers can filter stores by the salary per delivery to choose deliveries that pay the most.
-Customers can rate and review the store and delivery driver
-Customers can track the status of their order in real time
-Stores can set a delivery zone, so only customers within the zone can make orders.
-Customers can pay online through the application
-Stores can set a minimum order amount for delivery orders
-Stores can set delivery fee or offer free delivery for orders above a certain amount
-Customers can add multiple addresses, so they can choose where to deliver their orders.
-Stores can set the time for delivery and order cutoff time.
-Customers can schedule their delivery for a specific date and time.
-Delivery drivers can rate the store based on the order and delivery experience.
-Customers can leave feedback about the delivery driver.
-Stores can set their own delivery fees, and make the delivery fee visible to customers while they are ordering.
+* Customers can create an account and search for stores near their location to purchase goods from.
+* Customers can purchase goods from a store and leave a tip for the delivery driver through the application.
+* Store owners can create an account and list their store on the application, adding and managing the goods they are selling.
+* Store owners can create coupons for customers to use to receive discounts on their purchases.
+* Delivery drivers can create an account and register as a driver on the application, viewing a map of nearby stores that need deliveries and choosing which deliveries to accept.
+* Delivery drivers can filter stores by the salary per delivery to choose deliveries that pay the most.
+* Customers can rate and review the store and delivery driver
+* Customers can track the status of their order in real time
+* Stores can set a delivery zone, so only customers within the zone can make orders.
+* Customers can pay online through the application
+* Stores can set a minimum order amount for delivery orders
+* Stores can set delivery fee or offer free delivery for orders above a certain amount
+* Customers can add multiple addresses, so they can choose where to deliver their orders.
+* Stores can set the time for delivery and order cutoff time.
+* Customers can schedule their delivery for a specific date and time.
+* Delivery drivers can rate the store based on the order and delivery experience.
+* Customers can leave feedback about the delivery driver.
+* Stores can set their own delivery fees, and make the delivery fee visible to customers while they are ordering.
 
 
 
@@ -49,15 +49,15 @@ Delivery drivers can view a map of nearby stores that need deliveries and choose
 
 ## User Stories:
 
-As a consumer, I want to be able to create an account so that I can purchase goods from stores near my house.
-As a consumer, I want to be able to search for stores near my location so that I can easily find a store to purchase goods from.
-As a consumer, I want to be able to purchase goods from a store and leave a tip for the delivery driver through the application.
-As a store owner, I want to be able to create an account and list my store on the application so that customers can find and purchase goods from my store.
-As a store owner, I want to be able to add and manage the goods that I am selling so that customers can view and purchase them.
-As a store owner, I want to be able to create coupons for customers to use so that they can receive discounts on their purchases.
-As a delivery driver, I want to be able to create an account and register as a driver on the application so that I can receive delivery requests from stores.
-As a delivery driver, I want to be able to view a map of nearby stores that need deliveries so that I can choose which deliveries to accept.
-As a delivery driver, I want to be able to filter stores by the salary per delivery so that I can choose deliveries that pay the most.
+* As a consumer, I want to be able to create an account so that I can purchase goods from stores near my house.
+* As a consumer, I want to be able to search for stores near my location so that I can easily find a store to purchase goods from.
+* As a consumer, I want to be able to purchase goods from a store and leave a tip for the delivery driver through the application.
+* As a store owner, I want to be able to create an account and list my store on the application so that customers can find and purchase goods from my store.
+* As a store owner, I want to be able to add and manage the goods that I am selling so that customers can view and purchase them.
+* As a store owner, I want to be able to create coupons for customers to use so that they can receive discounts on their purchases.
+* As a delivery driver, I want to be able to create an account and register as a driver on the application so that I can receive delivery requests from stores.
+* As a delivery driver, I want to be able to view a map of nearby stores that need deliveries so that I can choose which deliveries to accept.
+* As a delivery driver, I want to be able to filter stores by the salary per delivery so that I can choose deliveries that pay the most.
 
 
 ## Conclusion:
