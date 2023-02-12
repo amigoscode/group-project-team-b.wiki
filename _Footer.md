@@ -1,5 +1,5 @@
 # Entity Relationship Diagram
 
-![Application-ERD](https://i.postimg.cc/J47PRvr5/App-ERD-v1.png)
+![Application-ERD](https://i.postimg.cc/VL8hyV54/App-ERD.png)
 
-Source:https://i.postimg.cc/J47PRvr5/App-ERD-v1.png
+Source:https://i.postimg.cc/VL8hyV54/App-ERD.png
