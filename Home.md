@@ -60,6 +60,44 @@ Delivery drivers can view a map of nearby stores that need deliveries and choose
 * As a delivery driver, I want to be able to filter stores by the salary per delivery so that I can choose deliveries that pay the most.
 
 
+## API Links
+
+0. User registration:
+* POST /api/v1/users/register - creates a new user in the system.
+* PUT /api/v1/users/:id - updates an existing user in the system.
+
+1. Login/Authentication:
+* POST /api/v1/users/login - logs in a user and returns a JWT token.
+* POST /api/v1/users/logout - logs out the current user.
+
+2. Store Management:
+* POST /api/v1/stores - creates a new store.
+* GET /api/v1/stores - retrieves a list of all stores.
+* GET /api/v1/stores/:id - retrieves the details of a specific store.
+* PUT /api/v1/stores/:id - updates an existing store.
+* DELETE /api/v1/stores/:id - deletes a specific store.
+
+3. Products Management:
+* POST /api/v1/products - creates a new product.
+* GET /api/v1/products - retrieves a list of all products.
+* GET /api/v1/products/:id - retrieves the details of a specific product.
+* PUT /api/v1/products/:id - updates an existing product.
+* DELETE /api/v1/products/:id - deletes a specific product.
+
+4. Orders Management:
+* POST /api/v1/orders - creates a new order.
+* GET /api/v1/orders - retrieves a list of all orders.
+* GET /api/v1/orders/:id - retrieves the details of a specific order.
+* PUT /api/v1/orders/:id - updates an existing order.
+* DELETE /api/v1/orders/:id - deletes a specific order.
+
+5. Delivery Management:
+* POST /api/v1/deliveries - creates a new delivery.
+* GET /api/v1/deliveries - retrieves a list of all deliveries.
+* GET /api/v1/deliveries/:id - retrieves the details of a specific delivery.
+* PUT /api/v1/deliveries/:id - updates an existing delivery.
+* DELETE /api/v1/deliveries/:id - deletes a specific delivery.
+
 ## Conclusion:
 
 
