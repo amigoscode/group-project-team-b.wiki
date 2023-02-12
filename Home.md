@@ -90,6 +90,8 @@ Delivery drivers can view a map of nearby stores that need deliveries and choose
 * GET /api/v1/orders/:id - retrieves the details of a specific order.
 * PUT /api/v1/orders/:id - updates an existing order.
 * DELETE /api/v1/orders/:id - deletes a specific order.
+* PUT /orders/{order_id}/cancel
+
 
 5. Delivery Management:
 * POST /api/v1/deliveries - creates a new delivery.
