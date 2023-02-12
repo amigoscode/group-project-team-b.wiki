@@ -98,6 +98,10 @@ Delivery drivers can view a map of nearby stores that need deliveries and choose
 * PUT /api/v1/deliveries/:id - updates an existing delivery.
 * DELETE /api/v1/deliveries/:id - deletes a specific delivery.
 
+6. Tipps:
+* POST /deliveries/{delivery_id}/tips
+
+
 ## Conclusion:
 
 
